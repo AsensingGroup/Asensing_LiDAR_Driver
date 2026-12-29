@@ -20,7 +20,7 @@ SyncQueue<std::shared_ptr<PointCloudMsg>> stuffed_cloud_queue;
 
 //
 // @brief point cloud callback function. The caller should register it to the lidar driver.
-//        Via this fucntion, the driver gets an free/unused point cloud message from the caller.
+//        Via this function, the driver gets a free/unused point cloud message from the caller.
 // @param msg  The free/unused point cloud message.
 //
 std::shared_ptr<PointCloudMsg> driverGetPointCloudFromCallerCallback(void)
@@ -50,12 +50,12 @@ void driverReturnPointCloudToCallerCallback(std::shared_ptr<PointCloudMsg> msg)
 
 //
 // @brief exception callback function. The caller should register it to the lidar driver.
-//        Via this function, the driver inform the caller that something happens.
+//        Via this function, the driver informs the caller that something happens.
 // @param code The error code to represent the error/warning/information
 //
 void exceptionCallback(const Error& code)
 {
-  // Note: This callback function runs in the packet-receving and packet-parsing/point-cloud_constructing thread of the driver, 
+  // Note: This callback function runs in the packet-receiving and packet-parsing/point-cloud_constructing thread of the driver, 
   //       so please DO NOT do time-consuming task here.
   AG_WARNING << code.toString() << AG_REND;
 }
@@ -71,7 +71,7 @@ void processCloud(void)
       continue;
     }
 
-    // Well, it is time to process the point cloud msg, even it is time-consuming.
+    // Well, it is time to process the point cloud msg, even if it is time-consuming.
     AG_MSG << "msg: " << msg->seq << " point cloud size: " << msg->points.size() << std::fixed << " ts: " << msg->timestamp
            << " timestamp offset: " << (getTimeHostWithAG() - msg->timestamp) << AG_REND;
 

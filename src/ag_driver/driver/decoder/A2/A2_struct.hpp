@@ -28,12 +28,12 @@ typedef struct
   uint8_t  LidarInfo;         // scan_mode:3 bits;   
                               //        0b000(MEMS-only); 0b001(Polygon-only);
                               // scan_module:3 bits; 
-                              //        06000(M-MEMS); 0b001(A-MEMS); 0b010(X-MEMS)
+                              //        0b000(M-MEMS); 0b001(A-MEMS); 0b010(X-MEMS)
                               // angle_mode:2 bits;  
                               //        0b00(Default); 0b01(Matrix_ON)
   uint8_t  Version;           // major version: 4 bits
                               // minor version: 4 bits
-  uint8_t  BlockNum;          // the block num in one MSOP pkg //the real blocnum
+  uint8_t  BlockNum;          // the block num in one MSOP pkg //the real blocknum
   uint16_t ChannelNum;        // the channel num in one block, here is 96
   uint8_t  LiDARFlag1;        // WaveMode:4 bits 
                               //       Echo pattern:2bit;
@@ -44,7 +44,7 @@ typedef struct
                               //       0b00(FreeRun); 0b01(Tracking); 0b10(Locked);0b11(Frozen)
   uint8_t  LiDARFlag2;
                               // AzimuthFlag :1 bit; 
-                              //       0b00(No Azimuth/Elevation info in ChannelData. Azimuth is in the DataBockHeader); 
+                              //       0b00(No Azimuth/Elevation info in ChannelData. Azimuth is in the DataBlockHeader); 
                               //       0b01(ChannelData has Azimuth/Elevation)
                               // SignatureFlag:1 bit; 
                               //       0b00(non); 0b01(has)
@@ -57,8 +57,8 @@ typedef struct
                               // Reserved:3 bit
   uint32_t PointNumInFrame;
   uint16_t PktLen;            // package payload length
-  uint16_t FrameSn;           // Frame sequnce num
-  uint16_t PktSeq;            // package sequnce num
+  uint16_t FrameSn;           // Frame sequence num
+  uint16_t PktSeq;            // package sequence num
   
   AGTimestampUTC Timestamp;
   uint16_t ElevationMirrorOffset;

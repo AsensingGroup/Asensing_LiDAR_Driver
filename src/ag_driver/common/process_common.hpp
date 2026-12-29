@@ -30,7 +30,7 @@ inline int16_t AG_SWAP_INT16(int16_t value)
 //#define M_PI 3.14159265f
 // 
 #ifndef _USE_MATH_DEFINES
-#define _USE_MATH_DEFINES // for VC++, required to use const M_IP in <math.h>
+#define _USE_MATH_DEFINES // for VC++, required to use const M_PI in <math.h>
 #endif
 
 #include <math.h>

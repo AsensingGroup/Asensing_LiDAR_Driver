@@ -26,7 +26,7 @@ enum ErrCode
 
   // warning
   ERRCODE_MSOPTIMEOUT     = 0x40,  // Timeout (1s) of receiving MSOP Packets
-  ERRCODE_NODIFOPRECV     = 0x41,  // Calibration data (in DIFOP packet in general) is not ready while handling MOSP Packet
+  ERRCODE_NODIFOPRECV     = 0x41,  // Calibration data (in DIFOP packet in general) is not ready while handling MSOP Packet
   ERRCODE_WRONGMSOPLEN    = 0x42,  // MSOP Packet length is wrong
   ERRCODE_WRONGMSOPID     = 0x43,  // MSOP Packet ID is wrong
   ERRCODE_WRONGDIFOPLEN   = 0x44,  // DIFOP Packet length is wrong

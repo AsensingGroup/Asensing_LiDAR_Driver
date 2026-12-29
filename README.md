@@ -100,7 +100,7 @@ cmake -DCOMPILE_DEMOS=ON ..
 
 在 `tool` 目录中，提供了一个点云可视化工具 `simple_viewer`。
 
-要编译这个工具，需使能 `COMPILE_TOOS` 选项。编译它需要安装 PCL 库和 Boost 库。
+要编译这个工具，需使能 `COMPILE_TOOLS` 选项。编译它需要安装 PCL 库和 Boost 库。
 
 ```bash
 cmake -DCOMPILE_TOOLS=ON ..
@@ -110,8 +110,8 @@ cmake -DCOMPILE_TOOLS=ON ..
 
 **Asensing_LiDAR_Driver** 的主要接口文件如下：
 
-- 点云消息定义: `src/msg/point_cloud_msg.hpp`, `src/msg/pcl_point_cloud_msg.hpp`
-- 接口定义: `src/api/lidar_driver.hpp`
-- 参数定义: `src/driver/driver_param.hpp`
-- 错误码定义: `src/common/error_code.hpp`
+- 点云消息定义: `src/ag_driver/msg/point_cloud_msg.hpp`, `src/ag_driver/msg/pcl_point_cloud_msg.hpp`
+- 接口定义: `src/ag_driver/api/lidar_driver.hpp`
+- 参数定义: `src/ag_driver/driver/driver_param.hpp`
+- 错误码定义: `src/ag_driver/common/error_code.hpp`
 
