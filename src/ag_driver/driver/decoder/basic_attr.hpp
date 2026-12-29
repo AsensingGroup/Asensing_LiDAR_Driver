@@ -89,7 +89,7 @@ inline double parseTimeWithAG(const AGTimestampUTC* tsUtc)
   // Time in second of the packets
   time_t unix_second = (timegm(&t));
 
-  // Timestamp contains in the packet
+  // Timestamp contained in the packet
   // roll back every second, probably in microsecond
   uint32_t timestampPacket = 0;
   for (int i = 0; i < 4; i++)
@@ -110,7 +110,7 @@ inline void createTimeWithAG(AGTimestampUTC* tsUtc)
 
   time_t unix_second = (tv.tv_sec);
 
-  // Timestamp contains in the packet
+  // Timestamp contained in the packet
   // roll back every second, probably in microsecond
   uint32_t timestampPacket = tv.tv_usec;
 
@@ -145,7 +145,7 @@ inline double getTimeHostWithAG(void)
 
   time_t unix_second = (tv.tv_sec);
 
-  // Timestamp contains in the packet
+  // Timestamp contained in the packet
   // roll back every second, probably in microsecond
   uint32_t timestampPacket = tv.tv_usec;
 

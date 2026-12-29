@@ -20,7 +20,7 @@ class LidarDriver
 public:
 
   /**
-   * @brief Constructor, instanciate the driver pointer
+   * @brief Constructor, instantiate the driver pointer
    */
   LidarDriver() 
     : driver_ptr_(std::make_shared<LidarDriverImpl<T_PointCloud>>())

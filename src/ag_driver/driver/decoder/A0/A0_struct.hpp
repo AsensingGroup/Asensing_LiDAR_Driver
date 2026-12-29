@@ -28,13 +28,13 @@ enum {
 typedef struct
 {
   uint8_t  id[4];           // package identification
-  uint32_t FrameSn;         // Frame sequnce num
-  uint16_t pkt_seq;         // package sequnce num
-  uint16_t PkgLen;          // package paload len
+  uint32_t FrameSn;         // Frame sequence num
+  uint16_t pkt_seq;         // package sequence num
+  uint16_t PkgLen;          // package payload len
   uint8_t  LidarType;       // identify lidar type
                             // 0x0(NA); 0x01(A0); 0x02(A2);
   uint8_t  LidarInfo;       // scan_mode:3 bits;   0b000(MEMS-only); 0b001(Polygon-only);
-                            // scan_module:3 bits; 06000(M-MEMS); 0b001(A-MEMS); 0b010(X-MEMS)
+                            // scan_module:3 bits; 0b000(M-MEMS); 0b001(A-MEMS); 0b010(X-MEMS)
                             // angle_mode:2 bits;  0b00(Default); 0b01(Matrix_ON) 
 
   uint8_t  VersionMajor;    // identify the using protocol major version
@@ -42,14 +42,14 @@ typedef struct
 
   AGTimestampUTC timestamp;
 
-  uint8_t  MeasureMode;     // identify city or high way road
-  uint8_t  LaserNum;        // the laser scan at the same time //the real lasenum
-  uint8_t  BlockNum;        // the block num in one MSOP pkg //the real blocnum
+  uint8_t  MeasureMode;     // identify city or highway road
+  uint8_t  LaserNum;        // the laser scan at the same time //the real lasernum
+  uint8_t  BlockNum;        // the block num in one MSOP pkg //the real blocknum
   uint8_t  EchoCount;     
   uint8_t  TimeSyncMode;    // self clock signal、sync clock signal
   uint8_t  TimeSyncStat;    // state of clock signal
   uint8_t  MemsTemp;        // the temperature of lidar
-  uint8_t  SlotNum;         // muti lidar identified by the slot num
+  uint8_t  SlotNum;         // multi lidar identified by the slot num
 
   uint32_t pointsNumInFrame;
   uint16_t Reserved;

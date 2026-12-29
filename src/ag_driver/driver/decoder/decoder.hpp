@@ -10,7 +10,7 @@
 #include "ag_driver/common/json.hpp"
 
 #ifndef _USE_MATH_DEFINES
-#define _USE_MATH_DEFINES // for VC++, required to use const M_IP in <math.h>
+#define _USE_MATH_DEFINES // for VC++, required to use const M_PI in <math.h>
 #endif
 
 #ifdef ENABLE_TRANSFORM
@@ -145,7 +145,7 @@ protected:
   DeviceStatus device_status_;
 
   bool angles_ready_; // is vert_angles/horiz_angles ready from csv file/difop packet?
-  double prev_pkt_ts_; // timestamp of prevous packet
+  double prev_pkt_ts_; // timestamp of previous packet
   double prev_point_ts_; // timestamp of previous point
   double first_point_ts_; // timestamp of first point
 

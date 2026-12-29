@@ -144,7 +144,7 @@ endif(${DISABLE_PCAP_PARSE})
 
 if(${ENABLE_TRANSFORM})
   message(=============================================================)
-  message("-- Enable Transform Fucntions")
+  message("-- Enable Transform Functions")
   message(=============================================================)
 
   add_definitions("-DENABLE_TRANSFORM")
